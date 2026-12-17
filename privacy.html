@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy · Dimension</title>
+<meta name="description" content="What data the Dimension Discord bot stores, why, and how to get it deleted.">
+<link rel="icon" href="avatar.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <img src="avatar.png" alt="Dimension avatar">
+  <div><div class="name">Dimension</div><div class="tag">Moderation &amp; utility bot for Discord</div></div>
+</header>
+<nav>
+  <a href="index.html">Home</a>
+  <a href="terms.html">Terms of Service</a>
+  <a href="privacy.html" aria-current="page">Privacy Policy</a>
+</nav>
+<main>
+<h1>Privacy Policy</h1>
+<p class="updated">Effective: 17 December 2026</p>
+
+<p>This policy explains what the Discord bot <b>Dimension</b> ("the bot", "we") stores, why, and how you can get
+your data deleted. It applies to the bot in every server it is added to and in direct messages.</p>
+
+<p class="note">Short version: Dimension stores Discord IDs and the settings, stats and moderation records its features
+need. It does <b>not</b> store your messages, does not sell or share data, and has no ads or tracking.</p>
+
+<h2>1. What the bot stores</h2>
+<table>
+  <tr><th>Data</th><th>What exactly</th><th>Why</th></tr>
+  <tr><td>Server settings</td><td>Server, channel and role IDs and the options admins choose (welcome message text, automod settings and blocked-word lists, level rewards, shop items, ticket panels, role menus, saved tags, YouTube channel IDs to announce)</td><td>So each server's setup keeps working</td></tr>
+  <tr><td>Welcome-card backgrounds</td><td>Images a server admin uploads with <code>/welcome background</code></td><td>To draw that server's welcome cards</td></tr>
+  <tr><td>Levels</td><td>Your user ID, XP, level, number of messages (a count only, never the text) and when you last earned XP</td><td>Levels, <code>/rank</code>, leaderboards, role rewards</td></tr>
+  <tr><td>Economy</td><td>Your user ID, coin balance and when you last used <code>/daily</code> or <code>/work</code></td><td>The server's coin system</td></tr>
+  <tr><td>Social</td><td>Marriages (both user IDs and the date) and roleplay counters (e.g. how often one user hugged another)</td><td><code>/marry</code>, <code>/profile</code>, <code>/interact</code></td></tr>
+  <tr><td>Moderation records</td><td>Warnings and moderation cases: the user ID, the moderator's ID, the action, the reason and the time</td><td>Moderation history for the server's staff, automatic punishments</td></tr>
+  <tr><td>Tickets</td><td>While a ticket is open: its channel ID, the user who opened it, the staff member who claimed it and when it was opened</td><td>The support-ticket system</td></tr>
+  <tr><td>Technical logs</td><td>Error messages and events such as "added to server X"</td><td>Finding and fixing problems</td></tr>
+</table>
+
+<h2>2. What the bot reads but does not store</h2>
+<ul>
+  <li><b>Message text</b> is read when it is sent, so automod can check it for things the server has blocked
+      (invite links, links, blocked words, spam, mass mentions). It is not saved.</li>
+  <li><b>Server logs:</b> if a server's admins turn on logs, the bot posts events (for example the text of a deleted or
+      edited message, joins, leaves and role changes) into a channel <i>of that server</i>. Those posts live in that
+      Discord server, under the server's control; the bot keeps no copy.</li>
+  <li><b>Ticket transcripts</b> are created when a ticket is closed, posted to the server's chosen log channel and sent
+      to the person who opened the ticket by direct message. The bot keeps no copy.</li>
+  <li><b>Profile pictures and names</b> are used to draw welcome and rank cards and are not saved.</li>
+</ul>
+
+<h2>3. Who data is shared with</h2>
+<p>Nobody, except as needed to run the bot:</p>
+<ul>
+  <li><b>Discord</b>, because the bot works through Discord. Discord's own
+      <a href="https://discord.com/privacy">Privacy Policy</a> applies to your use of Discord.</li>
+  <li><b>Hosting:</b> the bot runs on a rented cloud server (Oracle Cloud Infrastructure), where its data is stored.</li>
+  <li><b>GIFs</b> for roleplay commands are loaded from the public nekos.best API, and YouTube alerts read YouTube's
+      public video feeds. No personal data is sent to either.</li>
+</ul>
+<p>Data is never sold, rented or used for advertising.</p>
+
+<h2>4. How long data is kept</h2>
+<p>Data is kept while it is needed for the features above. Settings and stats stay stored if the bot is removed from a
+server, so everything works again if it is added back. Server admins can remove most data themselves, for example
+with <code>/clearwarnings</code>, <code>/levels setxp</code>, <code>/levels reset</code> or <code>/eco take</code>, and
+open tickets are deleted when they are closed. Technical logs are cleared out regularly.</p>
+
+<h2>5. Your rights and deleting your data</h2>
+<p>You can ask what data the bot holds about you, and ask for it to be corrected or deleted, through the contact below.
+Please include your Discord user ID. Server admins can ask for all of their server's data to be deleted the same way.</p>
+<p>Moderation records (warnings and cases) are part of a server's moderation history. Requests to delete them are
+handled together with that server's staff.</p>
+<p>If you are in the EU/EEA or the UK, data is processed on the basis of legitimate interest (Art. 6(1)(f) GDPR): providing
+the features that you and your server's admins use, and keeping servers safe. You have the rights to access,
+correction, deletion, restriction, objection and data portability, and you can complain to your data protection
+authority.</p>
+
+<h2>6. Children</h2>
+<p>Dimension is for people who meet Discord's minimum age in their country. It does not knowingly collect more
+information about anyone than described above.</p>
+
+<h2>7. Changes</h2>
+<p>If this policy changes, the new version is published on this page with a new effective date.</p>
+
+<h2>8. Contact</h2>
+<p>Questions or data requests: <a data-contact href="index.html">the issues page of this website's GitHub repository</a>.</p>
+</main>
+<footer>Dimension is not affiliated with or endorsed by Discord Inc.</footer>
+<script src="contact.js"></script>
+</body>
+</html>
