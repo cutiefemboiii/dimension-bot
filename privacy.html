@@ -20,13 +20,14 @@
 </nav>
 <main>
 <h1>Privacy Policy</h1>
-<p class="updated">Effective: 17 December 2026</p>
+<p class="updated">Effective: 20 December 2026</p>
 
 <p>This policy explains what the Discord bot <b>Dimension</b> ("the bot", "we") stores, why, and how you can get
 your data deleted. It applies to the bot in every server it is added to and in direct messages.</p>
 
 <p class="note">Short version: Dimension stores Discord IDs and the settings, stats and moderation records its features
-need. It does <b>not</b> store your messages, does not sell or share data, and has no ads or tracking.</p>
+need. It does <b>not</b> store your messages (only text you write <i>for</i> a feature, like a reminder or a suggestion),
+does not sell or share data, and has no ads or tracking.</p>
 
 <h2>1. What the bot stores</h2>
 <table>
@@ -36,13 +37,25 @@ need. It does <b>not</b> store your messages, does not sell or share data, and h
   <tr><td>Levels</td><td>Your user ID, XP, level, number of messages (a count only, never the text) and when you last earned XP</td><td>Levels, <code>/rank</code>, leaderboards, role rewards</td></tr>
   <tr><td>Economy</td><td>Your user ID, coin balance and when you last used <code>/daily</code> or <code>/work</code></td><td>The server's coin system</td></tr>
   <tr><td>Social</td><td>Marriages (both user IDs and the date) and roleplay counters (e.g. how often one user hugged another)</td><td><code>/marry</code>, <code>/profile</code>, <code>/interact</code></td></tr>
-  <tr><td>Moderation records</td><td>Warnings and moderation cases: the user ID, the moderator's ID, the action, the reason and the time</td><td>Moderation history for the server's staff, automatic punishments</td></tr>
+  <tr><td>Moderation records</td><td>Warnings and moderation cases: the user ID, the moderator's ID, the action, the reason and the time. For a timed kick also when it ends (removed once it's over)</td><td>Moderation history for the server's staff, automatic punishments</td></tr>
   <tr><td>Tickets</td><td>While a ticket is open: its channel ID, the user who opened it, the staff member who claimed it and when it was opened</td><td>The support-ticket system</td></tr>
+  <tr><td>Reminders</td><td>Your user ID, the reminder text, the channel and when to remind you</td><td><code>/remind</code>; deleted as soon as the reminder is delivered</td></tr>
+  <tr><td>Birthdays</td><td>Your user ID, birthday day and month, and the year only if you give it</td><td><code>/birthday</code> wishes and the birthday role</td></tr>
+  <tr><td>AFK</td><td>Your AFK message, since when, your previous nickname, and who pinged you while away (user ID and message link)</td><td><code>/afk</code>; removed when you're back</td></tr>
+  <tr><td>Community features</td><td>Suggestions (text, author ID, status), giveaway entries and winners (user IDs), starboard links, the counting game's current number, and the name color a server-tag wearer picked with tag perks</td><td><code>/suggest</code>, giveaways, starboard, counting</td></tr>
+  <tr><td>Moderation monitor</td><td>Only in servers whose admins turn it on: for flagged messages, the user ID, what was flagged (e.g. the matched word), the message link and the time; and, for 12 hours, that one user agreed to a kiss from another (both IDs). If staff put a member on the watch list: that member's ID, the reason, who added them and until when</td><td>Helping that server's staff spot hate speech and roleplay actions without consent</td></tr>
+  <tr><td>Block list</td><td>User or server IDs the bot's owner blocked from using the bot, with a reason</td><td>Stopping abuse of the bot</td></tr>
   <tr><td>Technical logs</td><td>Error messages and events such as "added to server X"</td><td>Finding and fixing problems</td></tr>
 </table>
 
 <h2>2. What the bot reads but does not store</h2>
 <ul>
+  <li><b>Moderation monitor:</b> if a server's admins turn it on, the bot checks messages for hate speech and checks
+      kiss commands (including other bots' commands) for consent. Flagged messages, and in consent checks up to 8 recent
+      messages between the two people, are posted to that server's staff-only log channel. For members that staff put on
+      the watch list (for a limited time), their messages, edits, deletions, voice activity and nickname changes in that
+      server are also copied to a staff-only thread. The bot itself keeps only
+      what's listed above. Someone who used a kiss command without asking may get a reminder by DM.</li>
   <li><b>Message text</b> is read when it is sent, so automod can check it for things the server has blocked
       (invite links, links, blocked words, spam, mass mentions). It is not saved.</li>
   <li><b>Server logs:</b> if a server's admins turn on logs, the bot posts events (for example the text of a deleted or
@@ -51,6 +64,15 @@ need. It does <b>not</b> store your messages, does not sell or share data, and h
   <li><b>Ticket transcripts</b> are created when a ticket is closed, posted to the server's chosen log channel and sent
       to the person who opened the ticket by direct message. The bot keeps no copy.</li>
   <li><b>Profile pictures and names</b> are used to draw welcome and rank cards and are not saved.</li>
+  <li><b>Age verification photos:</b> if a server uses age verification and you choose to send photos of an ID, they
+      are held <i>only in the bot's memory</i> while your check is open. They are never written to disk, the database,
+      logs or transcripts, and are never posted in a channel. Only that server's Administrators can view them, in a
+      window only they can see. They are deleted (overwritten) as soon as an Administrator approves, denies or asks for
+      new photos, when you cancel or leave the server, after 24 hours at the latest, or when the bot restarts. We
+      recommend covering everything except your photo and date of birth. The bot only remembers which channel is your
+      open check (channel and user ID) until it closes; after that, only the role you received remains. Photos you upload
+      pass through Discord's servers like any upload, under
+      <a href="https://discord.com/privacy">Discord's Privacy Policy</a>. Don't send ID photos if you are under 18.</li>
 </ul>
 
 <h2>3. Who data is shared with</h2>
