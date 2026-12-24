@@ -2,117 +2,134 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<title>Dimension privacy policy</title>
+<meta name="claude:search" content="Privacy policy of the Dimension Discord bot: what it stores and why, what it only reads, age verification photos, the moderation monitor, who data is shared with, how long it is kept and your rights.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy Policy · Dimension</title>
 <meta name="description" content="What data the Dimension Discord bot stores, why, and how to get it deleted.">
+<meta name="theme-color" content="#150a36">
 <link rel="icon" href="avatar.png">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header>
-  <img src="avatar.png" alt="Dimension avatar">
-  <div><div class="name">Dimension</div><div class="tag">Moderation &amp; utility bot for Discord</div></div>
-</header>
-<nav>
-  <a href="index.html">Home</a>
-  <a href="terms.html">Terms of Service</a>
-  <a href="privacy.html" aria-current="page">Privacy Policy</a>
-</nav>
-<main>
-<h1>Privacy Policy</h1>
-<p class="updated">Effective: 20 December 2026</p>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><div class="wrap">
+  <a class="brand" href="index.html"><img src="avatar.png" alt="" width="36" height="36">Dimension</a>
+  <a href="commands.html">Commands</a>
+  <a href="guide.html">Guide</a>
+  <a href="privacy.html" class="wide" aria-current="page">Privacy</a>
+  <a class="btn" href="guide.html#add" data-invite>Add to Discord</a>
+</div></header>
+<main id="main" class="page"><div class="wrap">
+<div class="text"><h1>Privacy Policy</h1>
+<p class="date">Last updated and in effect since: 24 December 2026, 03:39 (German time)</p>
+<p style="margin-top:22px">This policy explains what the Discord bot <b>Dimension</b> ("the bot", "we") stores, what it only reads, why, and how you can get your data. It applies in every server the bot is in, in direct messages and on this website.</p>
+<p class="short">Short version: Dimension stores Discord IDs and the settings, stats and moderation records its features need. It keeps no archive of your messages, only text you write for a feature, such as a reminder or a suggestion. It doesn't sell data and has no ads or tracking.</p>
+<style>.jump { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 26px; } .text .jump a { background: var(--deep); color: var(--moon); border-radius: 99px; padding: 9px 16px; text-decoration: none; min-height: 44px; font-size: 16px; } .text .jump a:hover { background: var(--edge); }</style><nav class="jump" aria-label="On this page"><a href="#who">Who runs it</a><a href="#stores">What it stores</a><a href="#reads">What it only reads</a><a href="#age">ID photos</a><a href="#monitor">Monitor and logs</a><a href="#shared">Sharing</a><a href="#owner">The owner</a><a href="#auto">Automatic decisions</a><a href="#time">How long</a><a href="#rights">Your rights</a><a href="#contact">Contact</a></nav>
 
-<p>This policy explains what the Discord bot <b>Dimension</b> ("the bot", "we") stores, why, and how you can get
-your data deleted. It applies to the bot in every server it is added to and in direct messages.</p>
+<h2 id="who">1. Who is responsible</h2>
+<p>Dimension is run by its developer, known on GitHub as <b>cutiefemboiii</b>. For anything about your data, write to <a href="mailto:cutiefemboiii@gmail.com">cutiefemboiii@gmail.com</a>.</p>
+<p>Each server's owner and staff decide which features are on and who can see their staff channels. They are responsible for what is posted in their own server.</p>
 
-<p class="note">Short version: Dimension stores Discord IDs and the settings, stats and moderation records its features
-need. It does <b>not</b> store your messages (only text you write <i>for</i> a feature, like a reminder or a suggestion),
-does not sell or share data, and has no ads or tracking.</p>
+<h2 id="stores">2. What the bot stores</h2>
+<p>Almost everything is stored separately for each server. What you find in a row is only stored if that server or you use the feature.</p>
+<dl class="rows"><div><dt>Server settings</dt><dd>Server, channel, role and message IDs, and the options admins choose: welcome and goodbye texts, AutoMod filters and blocked words, level rewards, shop items, ticket panels, role menus and buttons, sticky messages, saved tags with the ID of who saved them, YouTube channels to announce, channel permissions from before a lock or lockdown, and so on</dd><dd>So each server's setup keeps working</dd></div><div><dt>Welcome card backgrounds</dt><dd>Pictures an admin uploads with <code>/welcome background</code></dd><dd>To draw that server's welcome cards</dd></div><div><dt>Trusted people</dt><dd>User IDs the server owner adds with <code>/security trust</code></dd><dd>So anti-nuke doesn't stop them and they can change security settings</dd></div><div><dt>Moderation records</dt><dd>Warnings and cases: the member's ID, the staff member's ID, the action, the reason and the time</dd><dd>Moderation history and automatic punishments. Kept until deleted</dd></div><div><dt>Timed kicks</dt><dd>The member's ID, who kicked them, the reason and when it ends</dd><dd><code>/kick</code> with a duration. Removed once it's over</dd></div><div><dt>Jail</dt><dd>The jailed member's ID, the IDs of the roles to give back, the reason, who jailed them, since when and until when</dd><dd><code>/jail</code>. Removed when they're released. It stays if they leave, so rejoining doesn't end it</dd></div><div><dt>Verification</dt><dd>For new members who haven't verified yet: their user ID and the IDs of roles held back for them</dd><dd>So nobody skips the rules. Removed once they verify or leave</dd></div><div><dt>Age checks</dt><dd>While a check is open: the channel ID and the member's user ID. Never the photos, see section 3</dd><dd><code>/ageverify</code>. Removed when the check closes</dd></div><div><dt>Levels</dt><dd>User ID, XP, level, number of messages (only the count) and when XP was last earned</dd><dd><code>/rank</code>, <code>/leaderboard</code> and role rewards</dd></div><div><dt>Economy</dt><dd>User ID, coins and when <code>/daily</code> and <code>/work</code> were last used</dd><dd>Coins, games and the shop</dd></div><div><dt>Marriages and roleplay</dt><dd>Both user IDs and the wedding date, and counters such as how often one person hugged another. Actions used in DMs and group chats are counted too</dd><dd><code>/marry</code>, <code>/profile</code>, <code>/interact</code></dd></div><div><dt>Tickets</dt><dd>While a ticket is open: its channel, who opened it, who claimed it and when it was opened</dd><dd>The support desk. Removed when the ticket is closed or its channel is deleted</dd></div><div><dt>Giveaways</dt><dd>Prize and description, who started it, who entered and who won (user IDs)</dd><dd><code>/giveaway</code>, including rerolls later</dd></div><div><dt>Suggestions</dt><dd>The text, who wrote it and its status</dd><dd><code>/suggest</code> and staff answers</dd></div><div><dt>Starboard and counting</dt><dd>IDs of starred messages and their number of stars; the current number, the record and who counted last</dd><dd>The hall of fame and the counting game</dd></div><div><dt>Reminders</dt><dd>User ID, your text, the channel, a link to the message, and when it was made and is due</dd><dd><code>/remind</code>. Removed once delivered, or with <code>/remind delete</code></dd></div><div><dt>Birthdays</dt><dd>User ID, day and month, and the year only if you give it. Other members can see it in <code>/birthday list</code> and in the birthday wish</dd><dd>Birthday wishes and the birthday role. <code>/birthday remove</code> deletes it</dd></div><div><dt>AFK</dt><dd>Your AFK text, since when, your nickname from before, and the last 10 pings (who, and a link to the message)</dd><dd><code>/afk</code>. Removed with your next message or when you leave the server</dd></div><div><dt>Voice rooms</dt><dd>While your room is open: its channel ID and your user ID</dd><dd>So you can rename, limit and lock it</dd></div><div><dt>Tag perks</dt><dd>User ID and the name colour you picked</dd><dd><code>/tagperks color</code>. <code>/tagperks color none</code> deletes it at any time</dd></div><div><dt>Moderation monitor</dt><dd>Only if a server's admins turn it on. For flagged messages: user ID, what was flagged (such as the matched word), a link and the time. For the consent check: which two people agreed to a kiss and when. For members on the watch list: their ID, the reason, who added them and until when</dd><dd>Helping staff spot hate speech and roleplay without consent. An agreement counts for 12 hours and is then deleted. Watch-list entries are deleted when their time is over</dd></div><div><dt>Block list</dt><dd>IDs of users or servers blocked from using the bot, the reason and the time. For a blocked server also its owner's ID</dd><dd>Stopping abuse and keeping blocked servers from coming back</dd></div><div><dt>Rule checks</dt><dd>For servers: which rule may be broken, a short description, since when, the deadline and what was done. For people: strikes with user ID, server ID, the rule and the time. Never the text you wrote</dd><dd>Checking that the <a href="terms.html#checks">Terms</a> are followed. A server's entry is deleted once it's fixed or the bot leaves, strikes after 30 days, and the list of what was done after 90 days</dd></div><div><dt>Team role</dt><dd>The ID of the role and whether the server's staff allowed it to read the bot's log</dd><dd>See section 7. Removed when the bot's owner leaves the server</dd></div><div><dt>Technical log</dt><dd>Errors and events, such as being added to a server. Entries can contain names and IDs of servers and members</dd><dd>Finding and fixing problems. Old entries are removed automatically as new ones come in</dd></div></dl>
 
-<h2>1. What the bot stores</h2>
-<table>
-  <tr><th>Data</th><th>What exactly</th><th>Why</th></tr>
-  <tr><td>Server settings</td><td>Server, channel and role IDs and the options admins choose (welcome message text, automod settings and blocked-word lists, level rewards, shop items, ticket panels, role menus, saved tags, YouTube channel IDs to announce)</td><td>So each server's setup keeps working</td></tr>
-  <tr><td>Welcome-card backgrounds</td><td>Images a server admin uploads with <code>/welcome background</code></td><td>To draw that server's welcome cards</td></tr>
-  <tr><td>Levels</td><td>Your user ID, XP, level, number of messages (a count only, never the text) and when you last earned XP</td><td>Levels, <code>/rank</code>, leaderboards, role rewards</td></tr>
-  <tr><td>Economy</td><td>Your user ID, coin balance and when you last used <code>/daily</code> or <code>/work</code></td><td>The server's coin system</td></tr>
-  <tr><td>Social</td><td>Marriages (both user IDs and the date) and roleplay counters (e.g. how often one user hugged another)</td><td><code>/marry</code>, <code>/profile</code>, <code>/interact</code></td></tr>
-  <tr><td>Moderation records</td><td>Warnings and moderation cases: the user ID, the moderator's ID, the action, the reason and the time. For a timed kick also when it ends (removed once it's over)</td><td>Moderation history for the server's staff, automatic punishments</td></tr>
-  <tr><td>Tickets</td><td>While a ticket is open: its channel ID, the user who opened it, the staff member who claimed it and when it was opened</td><td>The support-ticket system</td></tr>
-  <tr><td>Reminders</td><td>Your user ID, the reminder text, the channel and when to remind you</td><td><code>/remind</code>; deleted as soon as the reminder is delivered</td></tr>
-  <tr><td>Birthdays</td><td>Your user ID, birthday day and month, and the year only if you give it</td><td><code>/birthday</code> wishes and the birthday role</td></tr>
-  <tr><td>AFK</td><td>Your AFK message, since when, your previous nickname, and who pinged you while away (user ID and message link)</td><td><code>/afk</code>; removed when you're back</td></tr>
-  <tr><td>Community features</td><td>Suggestions (text, author ID, status), giveaway entries and winners (user IDs), starboard links, the counting game's current number, and the name color a server-tag wearer picked with tag perks</td><td><code>/suggest</code>, giveaways, starboard, counting</td></tr>
-  <tr><td>Moderation monitor</td><td>Only in servers whose admins turn it on: for flagged messages, the user ID, what was flagged (e.g. the matched word), the message link and the time; and, for 12 hours, that one user agreed to a kiss from another (both IDs). If staff put a member on the watch list: that member's ID, the reason, who added them and until when</td><td>Helping that server's staff spot hate speech and roleplay actions without consent</td></tr>
-  <tr><td>Block list</td><td>User or server IDs the bot's owner blocked from using the bot, with a reason</td><td>Stopping abuse of the bot</td></tr>
-  <tr><td>Technical logs</td><td>Error messages and events such as "added to server X"</td><td>Finding and fixing problems</td></tr>
-</table>
-
-<h2>2. What the bot reads but does not store</h2>
+<h2 id="reads">3. What the bot reads but doesn't keep</h2>
 <ul>
-  <li><b>Moderation monitor:</b> if a server's admins turn it on, the bot checks messages for hate speech and checks
-      kiss commands (including other bots' commands) for consent. Flagged messages, and in consent checks up to 8 recent
-      messages between the two people, are posted to that server's staff-only log channel. For members that staff put on
-      the watch list (for a limited time), their messages, edits, deletions, voice activity and nickname changes in that
-      server are also copied to a staff-only thread. The bot itself keeps only
-      what's listed above. Someone who used a kiss command without asking may get a reminder by DM.</li>
-  <li><b>Message text</b> is read when it is sent, so automod can check it for things the server has blocked
-      (invite links, links, blocked words, spam, mass mentions). It is not saved.</li>
-  <li><b>Server logs:</b> if a server's admins turn on logs, the bot posts events (for example the text of a deleted or
-      edited message, joins, leaves and role changes) into a channel <i>of that server</i>. Those posts live in that
-      Discord server, under the server's control; the bot keeps no copy.</li>
-  <li><b>Ticket transcripts</b> are created when a ticket is closed, posted to the server's chosen log channel and sent
-      to the person who opened the ticket by direct message. The bot keeps no copy.</li>
-  <li><b>Profile pictures and names</b> are used to draw welcome and rank cards and are not saved.</li>
-  <li><b>Age verification photos:</b> if a server uses age verification and you choose to send photos of an ID, they
-      are held <i>only in the bot's memory</i> while your check is open. They are never written to disk, the database,
-      logs or transcripts, and are never posted in a channel. Only that server's Administrators can view them, in a
-      window only they can see. They are deleted (overwritten) as soon as an Administrator approves, denies or asks for
-      new photos, when you cancel or leave the server, after 24 hours at the latest, or when the bot restarts. We
-      recommend covering everything except your photo and date of birth. The bot only remembers which channel is your
-      open check (channel and user ID) until it closes; after that, only the role you received remains. Photos you upload
-      pass through Discord's servers like any upload, under
-      <a href="https://discord.com/privacy">Discord's Privacy Policy</a>. Don't send ID photos if you are under 18.</li>
+<li><b>Messages</b> are read when they're sent, for AutoMod, levels, the counting game, commands that start with a dot and the media lock. Up to about 1,000 recent messages stay in the bot's memory for a while, so logs can show what was edited or deleted. They're gone after a restart and never written to its database.</li>
+<li><b>Security checks</b> keep recent joins and recent staff actions, such as deleted channels, in memory for a short time. With verification on, the bot also looks at which invite someone used and who made it, and may show that to staff.</li>
+<li><b>Names and profile pictures</b> are used to draw welcome and rank cards. They aren't saved.</li>
+<li><b>AFK pings:</b> if you ping someone who is AFK, the bot may delete your message and post it again in the same channel under your name and picture, without the notification.</li>
+<li><b>Rule checks:</b> the bot looks at every server when it's added and every few hours: its name, description and owner, how many members are bots, and how the bot's own features are set up, for example whether everyone can see the monitor's log channel. For a few commands whose text the bot posts for others, such as <code>/suggest</code> or <code>/poll</code>, it checks the text for hateful slogans before posting. It also counts how many commands someone sends in a short time.</li>
+<li><b>Starred messages</b> are copied into the server's starboard channel with the author's name. Only messages from channels every member can see are used.</li>
 </ul>
 
-<h2>3. Who data is shared with</h2>
-<p>Nobody, except as needed to run the bot:</p>
+<h3 id="age">Photos for age verification</h3>
+<p>If a server uses age verification, sending photos is your choice. Without them you simply don't get the 18+ role.</p>
 <ul>
-  <li><b>Discord</b>, because the bot works through Discord. Discord's own
-      <a href="https://discord.com/privacy">Privacy Policy</a> applies to your use of Discord.</li>
-  <li><b>Hosting:</b> the bot runs on a rented cloud server (Oracle Cloud Infrastructure), where its data is stored.</li>
-  <li><b>GIFs</b> for roleplay commands are loaded from the public nekos.best API, and YouTube alerts read YouTube's
-      public video feeds. No personal data is sent to either.</li>
+<li>Photos are held <b>only in the bot's memory</b>. They're never written to its disk, database or logs, and never posted in a channel.</li>
+<li>Only that server's Administrators can open them, in a window only they can see.</li>
+<li>They're wiped when an Administrator approves, denies or asks for new ones, when you cancel or leave, after 24 hours, or when the bot restarts.</li>
+<li>Afterwards the bot keeps no record of the check. What remains is the role you received, and the server's own logs can show that you got it.</li>
+<li>Uploads pass through Discord's servers like any other upload. The bot can't stop an Administrator from taking a screenshot, so only send photos to servers you trust.</li>
+<li>Cover everything except your photo and date of birth. <b>Don't send ID photos if you're under 18.</b></li>
 </ul>
-<p>Data is never sold, rented or used for advertising.</p>
 
-<h2>4. How long data is kept</h2>
-<p>Data is kept while it is needed for the features above. Settings and stats stay stored if the bot is removed from a
-server, so everything works again if it is added back. Server admins can remove most data themselves, for example
-with <code>/clearwarnings</code>, <code>/levels setxp</code>, <code>/levels reset</code> or <code>/eco take</code>, and
-open tickets are deleted when they are closed. Technical logs are cleared out regularly.</p>
+<h2 id="monitor">4. Logs, transcripts and the monitor</h2>
+<p>Servers can turn these on. What they post lives in that Discord server, under its staff's control, and the bot can't delete it for you. Please ask that server's staff.</p>
+<ul>
+<li><b>Server logs</b> show edited and deleted messages, joins, leaves, bans, name and role changes and voice activity in a channel the staff choose.</li>
+<li><b>Ticket transcripts</b> are made when a ticket is closed. They go to the server's log channel, if one is set, and to the person who opened the ticket by direct message.</li>
+<li><b>The moderation monitor</b> checks messages for hate speech and other words the staff choose, and checks whether kiss commands, including those of other bots, were agreed to. Flagged messages, and up to eight recent messages between the two people in a consent check, are posted to a staff log channel. Someone who didn't ask first may get a reminder by direct message.</li>
+<li><b>The watch list</b> is part of the monitor. For members the staff put on it, their messages, edits, deletions, voice activity and nickname changes in that server are copied to a staff thread. This lasts 30 days unless the staff choose another time or no end date.</li>
+<li>The bot doesn't tell members individually that a server uses the monitor or that they're on the watch list. You can ask us what is stored about you at any time.</li>
+<li>Age-check channels are left out of all of these.</li>
+</ul>
 
-<h2>5. Your rights and deleting your data</h2>
-<p>You can ask what data the bot holds about you, and ask for it to be corrected or deleted, through the contact below.
-Please include your Discord user ID. Server admins can ask for all of their server's data to be deleted the same way.</p>
-<p>Moderation records (warnings and cases) are part of a server's moderation history. Requests to delete them are
-handled together with that server's staff.</p>
-<p>If you are in the EU/EEA or the UK, data is processed on the basis of legitimate interest (Art. 6(1)(f) GDPR): providing
-the features that you and your server's admins use, and keeping servers safe. You have the rights to access,
-correction, deletion, restriction, objection and data portability, and you can complain to your data protection
-authority.</p>
+<h2 id="messages">5. Direct messages from the bot</h2>
+<p>The bot may message you about something that concerns you: a warning, kick, ban or other action against you, a closed ticket, a reminder, an answer to your suggestion, an age check, a server's welcome message, a security alert if you own the server, or a reply to a request you sent us. It sends no advertising. You can block it or switch off direct messages in Discord.</p>
 
-<h2>6. Children</h2>
-<p>Dimension is for people who meet Discord's minimum age in their country. It does not knowingly collect more
-information about anyone than described above.</p>
+<h2 id="shared">6. Who data is shared with</h2>
+<ul>
+<li><b>Discord</b>, because the bot works through Discord. Its own <a href="https://discord.com/privacy">Privacy Policy</a> applies to your use of Discord.</li>
+<li><b>Oracle Cloud Infrastructure</b>, where the bot's server and its data are hosted.</li>
+<li><b>nekos.best and YouTube:</b> the bot loads GIFs and public video feeds from them. No information about you is sent to either.</li>
+<li><b>Authorities</b>, only if the law requires it.</li>
+</ul>
+<p>Some of these companies, such as Discord and GitHub, are based in the USA and may process data there. Data is never sold, rented or used for advertising.</p>
+<p>Within a server, other members can see things like ranks, balances, marriages and birthdays through the bot's commands, and staff can see moderation records.</p>
 
-<h2>7. Changes</h2>
-<p>If this policy changes, the new version is published on this page with a new effective date.</p>
+<h2 id="owner">7. What the bot's owner can see</h2>
+<p>To run the bot, its owner can see which servers it is in, with their names, member counts and owners, and can look up, export or delete what is stored about a user ID or a server. The owner can send announcements to channels that signed up for update messages, write in a server's channel through the bot, and create a single-use invite that lasts one hour to help a server with a problem. The owner also sees the results of the rule checks, and how many warnings, kicks and similar actions the bot carried out in a server, as numbers without names.</p>
+<p>When the bot's owner joins a server, the bot gives them a <b>team role</b>, so everyone can see who they are. The role has no permissions. Only that server's own Administrators can let it read the bot's mod-log and security-alert channels, and they can take that back at any time. It never opens server logs, the monitor, tickets or age checks.</p>
 
-<h2>8. Contact</h2>
-<p>Questions or data requests: <a data-contact href="index.html">the issues page of this website's GitHub repository</a>.</p>
-</main>
-<footer>Dimension is not affiliated with or endorsed by Discord Inc.</footer>
-<script src="contact.js"></script>
+<h2 id="time">8. How long data is kept</h2>
+<ul>
+<li>Data marked "removed" or "deleted" in section 2 goes away by itself at that point, or within about an hour. Everything else is kept until you, the server's staff or we delete it, also when you leave a server.</li>
+<li>If the bot is removed from a server, that server's data stays, so everything works again if it comes back. The server's owner can ask us to delete it, including the welcome card picture.</li>
+<li>Staff can delete a lot themselves, for example with <code>/clearwarnings</code>, <code>/levels setxp</code>, <code>/levels reset</code>, <code>/eco take</code> or <code>/tag delete</code>.</li>
+<li>We may keep backup copies of the database so data isn't lost if something breaks. The bot's server keeps the last five. Deleted data can remain in a backup until that copy is replaced or deleted.</li>
+</ul>
+
+<h2 id="rights">9. Your rights</h2>
+<p>You can ask for a copy of the data stored about you, have it corrected or deleted, ask us to limit how it's used, receive it in a common file format, and object to its use. If you agreed to something, you can take that back at any time for the future. Write to <a href="mailto:cutiefemboiii@gmail.com">cutiefemboiii@gmail.com</a> and include your Discord user ID. We answer within one month. We may ask you to confirm from your Discord account that it's really you.</p>
+<p>When we delete your data, this is what happens:</p>
+<ul>
+<li>Everything about you is deleted: levels, coins, marriages, counters, reminders, birthday, suggestions, giveaway entries, AFK and so on. An open age check is ended and its photos are wiped.</li>
+<li>Things that belong to a server, such as a tag you saved or a giveaway you started, stay without your ID.</li>
+<li>An open ticket stays until it's closed, and a jail entry until you're released, because your roles are saved in it.</li>
+<li>An entry on the block list stays, because it would be useless otherwise.</li>
+<li>If we make a copy of your data for you, it's deleted from the bot's server after seven days.</li>
+</ul>
+<p>Strikes from the rule checks stay until they expire after 30 days, unless we agree to delete them earlier. Warnings, cases, monitor entries and running timed kicks belong to a server's moderation. We decide about deleting those together with that server's staff, and tell you if there's a reason to keep them.</p>
+<p>In the EU, the EEA and the UK, these are the legal grounds under the GDPR:</p>
+<ul>
+<li><b>Your consent</b> (Art. 6(1)(a)) for age verification photos and other things you hand in by choice, such as your birthday.</li>
+<li><b>Providing what you ask for</b> (Art. 6(1)(b)), such as reminders, tickets or giveaways you enter.</li>
+<li><b>Legitimate interest</b> (Art. 6(1)(f)) for moderation, security, levels, logs, rule checks, the block list and keeping the bot running: servers want to be safe, and the bot has to work and not be misused.</li>
+</ul>
+<p>You can also complain to the data protection authority where you live.</p>
+
+<h2 id="auto">10. Automatic decisions</h2>
+<p>If a server turns them on, AutoMod, warning punishments, anti-nuke, anti-raid, the account-age filter and timed kicks act by themselves, for example by deleting a message or by timing out, kicking or banning someone. They only affect that Discord server. If you think one was wrong, ask the server's staff: they can undo it.</p>
+<p>The bot also protects itself. Someone who sends far too many commands at once is paused for ten minutes, and that counts as a strike, just like trying to make the bot post a hateful slogan. Three strikes within 30 days block a person from using the bot. In clear cases the bot leaves and blocks a server by itself. The <a href="terms.html#checks">Terms</a> explain when. If this happened to you, write to <a href="mailto:cutiefemboiii@gmail.com">cutiefemboiii@gmail.com</a>: a person will look at it, and you can explain your side.</p>
+
+<h2 id="website">11. This website</h2>
+<p>This website sets no cookies and has no analytics or ads. Its fonts and pictures come from the site itself, and the demos run in your browser without sending anything. It's hosted on GitHub Pages, so GitHub may process your IP address to deliver the pages, under <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>.</p>
+
+<h2 id="children">12. Children</h2>
+<p>Dimension is for people who meet Discord's minimum age in their country. If we learn that data belongs to someone younger, we delete it.</p>
+
+<h2 id="security">13. Security</h2>
+<p>The database is on a server only the bot's owner can access. No system is perfectly safe. If a leak puts you at serious risk, we'll tell the people and authorities that have to be told.</p>
+
+<h2 id="changes">14. Changes</h2>
+<p>If this policy changes, the new version appears here with a new date.</p>
+
+<h2 id="contact">15. Contact</h2>
+<p><a href="mailto:cutiefemboiii@gmail.com">cutiefemboiii@gmail.com</a></p></div>
+</div></main>
+<footer><div class="wrap"><a href="commands.html">Commands</a><a href="guide.html">Setup guide</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of service</a><a href="https://github.com/cutiefemboiii/dimension-bot/issues">Report a problem</a><p>Dimension is not affiliated with or endorsed by Discord Inc.</p></div></footer>
+<script src="site.js"></script>
 </body>
 </html>

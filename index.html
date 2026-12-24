@@ -2,45 +2,279 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<title>Dimension bot</title>
+<meta name="claude:search" content="Website of Dimension, a free all-in-one Discord bot. Visitors read what it does and try live demos: stopping a channel wipe, a welcome card, role menus, a rank card and a small chat with fun commands. Big smiling portal over a night sky, then full fields of violet, pink, white and blue. Also a landing page or home page for a Discord bot.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dimension · Discord bot</title>
-<meta name="description" content="Dimension: an all-in-one moderation and utility bot for Discord.">
+<meta name="description" content="Dimension is a free Discord bot for moderation, anti-nuke, welcome cards, roles, tickets, levels, giveaways and anime GIFs. One command sets it up.">
+<meta property="og:title" content="Dimension, a Discord bot for your whole server">
+<meta property="og:description" content="Moderation, anti-nuke, welcome cards, roles, tickets, levels, giveaways and hugs. Free, and set up with one command.">
+<meta property="og:image" content="https://cutiefemboiii.github.io/dimension-bot/avatar.png">
+<meta name="theme-color" content="#150a36">
 <link rel="icon" href="avatar.png">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header>
-  <img src="avatar.png" alt="Dimension avatar">
-  <div><div class="name">Dimension</div><div class="tag">Moderation &amp; utility bot for Discord</div></div>
-</header>
-<nav>
-  <a href="index.html" aria-current="page">Home</a>
-  <a href="terms.html">Terms of Service</a>
-  <a href="privacy.html">Privacy Policy</a>
-</nav>
-<main>
-<h1>Your server's all-in-one bot ✨</h1>
-<p>Dimension keeps your server safe and fun: moderation, automod and logs, welcome cards and autoroles, role menus,
-tickets, levels, an economy and anime roleplay GIFs, all with slash commands.</p>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><div class="wrap">
+  <a class="brand" href="index.html"><img src="avatar.png" alt="" width="36" height="36">Dimension</a>
+  <a href="commands.html">Commands</a>
+  <a href="guide.html">Guide</a>
+  <a class="wide" href="privacy.html">Privacy</a>
+  <a class="btn" href="guide.html#add" data-invite>Add to Discord</a>
+</div></header>
 
-<div class="features">
-  <div><b>🛡️ Moderation</b><span>Warn, timeout, kick, ban, purge, numbered cases and automatic punishments</span></div>
-  <div><b>🤖 AutoMod &amp; logs</b><span>Blocks invites, spam and bad words; logs edits, deletes, joins and more</span></div>
-  <div><b>👋 Welcome</b><span>Welcome cards, goodbye and boost messages, autoroles</span></div>
-  <div><b>📋 Role menus</b><span>Dropdowns, buttons and reactions, plus ready-made sets (pronouns, countries, colors)</span></div>
-  <div><b>🎫 Tickets</b><span>Private support channels with claim, close and transcripts</span></div>
-  <div><b>⭐ Levels &amp; economy</b><span>XP, rank cards, role rewards, coins, games and a role shop</span></div>
-  <div><b>🎉 Roleplay &amp; fun</b><span>Hug, pat and 50 anime GIF actions, also in DMs</span></div>
-  <div><b>📺 Alerts</b><span>Announces new YouTube uploads</span></div>
-</div>
+<main id="main">
+<style>
+.hero { position: relative; isolation: isolate; overflow: clip; text-align: center; padding: clamp(26px, 5vw, 54px) var(--side) 0; }
+.hero p { margin: 18px auto 0; font-size: clamp(17px, 2vw, 20px); color: #ded2fb; max-width: 47ch; }
+.go { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: 26px; position: relative; z-index: 2; }
+.stars { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; }
+.portal { position: relative; width: min(118vw, 780px); left: 50%; translate: -50% 0; aspect-ratio: 1; margin-bottom: calc(min(118vw, 780px) * -.27); }
+.portal > svg { width: 100%; height: 100%; overflow: visible; }
+.boop { position: absolute; inset: 14%; border-radius: 50%; border: 0; background: none; cursor: pointer; }
+.say { position: absolute; left: 50%; top: 15.5%; translate: -50% 0; background: var(--moon); color: var(--ink); font-weight: 700; font-size: 16px; padding: 7px 18px; border-radius: 99px; white-space: nowrap; pointer-events: none; }
+.eyes { transition: transform .12s ease-out; }
+.lids { transform-box: fill-box; transform-origin: center; animation: blink 5.5s infinite; }
+@keyframes blink { 0%, 95%, 100% { transform: scaleY(1); } 97.5% { transform: scaleY(.08); } }
+.spin { transform-origin: 400px 400px; animation: spin 40s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+</style>
+<section class="hero">
+  <svg class="stars" aria-hidden="true" preserveAspectRatio="xMidYMax slice" viewBox="0 0 1400 900">
+    <g fill="#1d0f47"><circle cx="700" cy="810" r="760"/></g><circle cx="700" cy="810" r="620" fill="#26145a"/><circle cx="700" cy="810" r="500" fill="#321b73"/>
+    <g fill="#fff"><circle cx="90" cy="120" r="2.5"/><circle cx="210" cy="330" r="2"/><circle cx="330" cy="70" r="2"/><circle cx="1290" cy="180" r="2.5"/><circle cx="1130" cy="60" r="2"/><circle cx="1220" cy="420" r="2"/><circle cx="60" cy="560" r="2"/><circle cx="1350" cy="640" r="2.5"/><circle cx="480" cy="30" r="1.6"/><circle cx="930" cy="26" r="1.6"/><circle cx="165" cy="720" r="2"/>
+    <path d="M150 210q3 19 22 22q-19 3-22 22q-3-19-22-22q19-3 22-22zM1240 270q4 25 29 29q-25 4-29 29q-4-25-29-29q25-4 29-29zM255 520q3 16 19 19q-16 3-19 19q-3-16-19-19q16-3 19-19z"/></g>
+  </svg>
+  <h1>One bot for your whole server</h1>
+  <p>Dimension moderates, welcomes, hands out roles, runs tickets and giveaways, and hugs your friends. It's free, and one command sets it up.</p>
+  <div class="go"><a class="btn" href="guide.html#add" data-invite>Add to Discord</a><a class="btn line" href="commands.html">See the commands</a></div>
+  <div class="portal" id="portal">
+    <svg viewBox="0 0 800 800" aria-hidden="true">
+      <defs>
+        <linearGradient id="ring" x1="0" y1=".2" x2="1" y2=".9"><stop stop-color="#ff86d3"/><stop offset=".5" stop-color="#b56bff"/><stop offset="1" stop-color="#5cc0ff"/></linearGradient>
+        <radialGradient id="orb" cx=".5" cy=".46" r=".56"><stop stop-color="#f3dcff"/><stop offset=".34" stop-color="#c69bff"/><stop offset=".74" stop-color="#8a52f2"/><stop offset="1" stop-color="#5a2dc4"/></radialGradient>
+      </defs>
+      <circle cx="400" cy="400" r="346" fill="#4a2499"/>
+      <circle cx="400" cy="400" r="300" fill="url(#orb)" stroke="url(#ring)" stroke-width="42"/>
+      <g fill="none" stroke="#fff" stroke-linecap="round">
+        <g stroke-width="9" opacity=".85"><path d="M142 296a278 278 0 0 1 72-104"/><path d="M640 540a278 278 0 0 1-60 74"/></g>
+        <g class="spin" stroke-width="10" opacity=".34"><path d="M190 380a212 212 0 0 1 150-184"/><path d="M400 170a230 230 0 0 1 226 190"/><path d="M604 480a218 218 0 0 1-300 118"/><path d="M262 316a162 162 0 0 1 150-78"/><path d="M548 462a160 160 0 0 1-90 86"/></g>
+      </g>
+      <g opacity=".8" fill="#ff8fcb"><ellipse cx="262" cy="452" rx="52" ry="32"/><ellipse cx="538" cy="452" rx="52" ry="32"/></g>
+      <g class="eyes" id="eyes"><g class="lids">
+        <g fill="#1c0c45"><ellipse cx="306" cy="374" rx="33" ry="42"/><ellipse cx="494" cy="374" rx="33" ry="42"/></g>
+        <g fill="#fff"><circle cx="295" cy="357" r="12"/><circle cx="483" cy="357" r="12"/><circle cx="317" cy="391" r="6"/><circle cx="505" cy="391" r="6"/></g>
+      </g></g>
+      <path d="M352 446q4 32 26 32q18 0 22-20q4 20 22 20q22 0 26-32" fill="none" stroke="#1c0c45" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <button class="boop" id="boop" type="button" aria-label="Boop Dimension"></button>
+    <span class="say" id="say" role="status">Boop me!</span>
+  </div>
+</section>
 
-<h2>Getting started</h2>
-<p>Add Dimension to your server, move its role above the roles it should manage, then run <code>/setup quick</code>.
-<code>/help</code> lists every command.</p>
+<style>
+.chans { list-style: none; margin: 0 0 16px; padding: 0; display: grid; gap: 3px; }
+.chans li { display: flex; align-items: center; gap: 10px; min-height: 40px; padding: 4px 12px; border-radius: 12px; color: var(--soft); }
+.chans li::before { content: "#"; font-weight: 700; font-size: 20px; color: #8f79cf; }
+.chans li.gone { color: #ff9db4; text-decoration: line-through; background: #4b1545; }
+.chans li.back { color: var(--moon); background: #2c3f86; }
+.chans i { font-style: normal; font-size: 14px; margin-left: auto; text-decoration: none; }
+.alert { border-left: 5px solid #ff5f85; background: var(--deep); border-radius: 4px 16px 16px 4px; padding: 13px 16px; margin-bottom: 16px; min-height: 178px; }
+.alert dl { margin: 8px 0 0; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 3px 14px; font-size: 15.5px; }
+.alert dt { color: var(--soft); } .alert dd { margin: 0; }
+.alert.idle { border-color: #7fe0b0; }
+</style>
+<section class="world violet" id="safe"><div class="wrap">
+  <div class="pair">
+    <div>
+      <h2>Someone wipes your channels. Dimension puts them back.</h2>
+      <p>It watches the audit log. When someone you haven't marked as trusted deletes channels, bans people or adds webhooks too fast, it stops them and rebuilds what they broke: channels with their permissions, roles with their members.</p>
+      <p>Messages inside a deleted channel can't be brought back.</p>
+    </div>
+    <div class="panel">
+      <ul class="chans" id="chans"><li>welcome</li><li>general</li><li>memes</li><li>support</li><li>events</li></ul>
+      <div class="alert idle" id="alert" aria-live="polite"><b>Anti-nuke is on</b><dl><dt>Steps in at</dt><dd>3 channel or role deletes in 30 seconds</dd><dt>Then</dt><dd>removes all their roles and times them out for a day</dd></dl></div>
+      <button class="btn" id="nuke" type="button">Delete channels as a rogue admin</button>
+    </div>
+  </div>
+  <ul class="feats">
+    <li><h3><a href="commands.html#security">Anti-raid</a></h3>Ten joins in 30 seconds turns on raid mode: raiders are kicked, and invites and member DMs are paused.</li>
+    <li><h3><a href="commands.html#automod">AutoMod</a></h3>Removes invite links, spam, blocked words, shouting and mass mentions. You choose what gets a warning or a timeout.</li>
+    <li><h3><a href="commands.html#moderation">Timed kicks</a></h3>Kick someone for two hours or two days. If they rejoin early, they're kicked again and told when they can return.</li>
+    <li><h3><a href="commands.html#moderation">Cases and warnings</a></h3>Every action gets a number and a reason. Three warnings can mean a timeout, five a kick, seven a ban.</li>
+    <li><h3><a href="commands.html#server-logs">Server logs</a></h3>Edited and deleted messages, joins, leaves, role changes and voice activity, in one private channel.</li>
+    <li><h3><a href="commands.html#verification">Verification</a></h3>New members pick roles and accept the rules before they see the server. Invites that hand out roles can't skip it.</li>
+    <li><h3><a href="commands.html#jail">Jail</a></h3>Takes someone's roles and leaves them one channel to talk to staff in. Leaving and rejoining doesn't get them out.</li>
+    <li><h3><a href="commands.html#security">Panic button</a></h3>Locks every channel and starts raid mode at once. When it's over, each channel goes back to how it was.</li>
+  </ul>
+</div></section>
 
-<p>By using Dimension you agree to the <a href="terms.html">Terms of Service</a> and the
-<a href="privacy.html">Privacy Policy</a>.</p>
+<style>
+.card { aspect-ratio: 1024 / 450; border-radius: 14px; display: grid; align-content: center; justify-items: center; text-align: center; color: #fff; padding: 8px 16px; background: linear-gradient(color-mix(in srgb, var(--c) 80%, #000), #14141e); overflow: hidden; }
+.card img { width: 40%; max-width: 128px; aspect-ratio: 1; object-fit: cover; border-radius: 50%; border: 4px solid #fff; margin-bottom: 4%; width: clamp(70px, 24%, 128px); }
+.card b { font-size: clamp(19px, 3.1vw, 30px); line-height: 1.2; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.card span { font-size: clamp(14px, 1.7vw, 17px); color: #e6e6e6; }
+.msg { margin-bottom: 10px; overflow-wrap: anywhere; }
+.set { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 12px 20px; align-items: end; margin-top: 16px; }
+.set label, .set legend { font-size: 15px; color: var(--soft); padding: 0; margin-bottom: 4px; }
+.set label { display: block; }
+.set input[type=text], .chatbox input { width: 100%; min-height: 46px; font-size: 16px; background: var(--deep); border: 2px solid var(--edge); border-radius: 14px; padding: 8px 14px; color: var(--moon); }
+.set fieldset { border: 0; padding: 0; margin: 0; }
+.dots { display: flex; gap: 2px; }
+.dots label { width: 44px; height: 46px; display: grid; place-items: center; margin: 0; cursor: pointer; }
+.dots input { appearance: none; margin: 0; width: 30px; height: 30px; border-radius: 50%; background: var(--c); border: 3px solid transparent; box-shadow: 0 0 0 2px var(--edge); cursor: pointer; }
+.dots input:checked { box-shadow: 0 0 0 3px var(--moon); }
+@media (max-width: 520px) { .set { grid-template-columns: minmax(0, 1fr); } .dots label:first-child { margin-left: -7px; } }
+.pick { margin-top: clamp(40px, 6vw, 72px); }
+.pick > p { margin: 12px 0 22px; }
+.tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.tabs button, .chips button { min-height: 44px; border-radius: 99px; border: 0; padding: 8px 18px; cursor: pointer; font-weight: 700; }
+.tabs button { background: none; box-shadow: inset 0 0 0 2px var(--ink); }
+.tabs button[aria-pressed=true] { background: var(--ink); color: var(--moon); }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; min-height: 148px; align-content: flex-start; }
+.chips button { background: #ffd0ed; color: var(--ink); }
+.chips button[aria-pressed=true] { background: var(--violet); color: #fff; }
+.have { margin-top: 16px; font-weight: 700; }
+@media (max-width: 520px) { .chips { min-height: 200px; } }
+</style>
+<section class="world pink" id="welcome"><div class="wrap">
+  <div class="pair flip">
+    <div>
+      <h2>Every new member gets a proper hello</h2>
+      <p>A card with their picture and name, in your colour or on your own background. Dimension can also send them a private message, say goodbye when they leave and thank the people who boost.</p>
+      <p>Type a name and pick a colour to see the card your server would post.</p>
+    </div>
+    <div class="panel">
+      <p class="msg">Welcome to <b>your server</b>, <b id="wat">@Mika</b>! 🎉</p>
+      <div class="card" id="wcard" style="--c:#6b34e4"><img src="avatar.png" alt=""><b id="wname">Welcome, Mika!</b><span>You are member #128</span></div>
+      <div class="set">
+        <div><label for="wn">Name</label><input type="text" id="wn" value="Mika" maxlength="32" autocomplete="off"></div>
+        <fieldset><legend>Card colour</legend><div class="dots" id="wc">
+          <label><input type="radio" name="wc" id="wc1" value="#6b34e4" style="--c:#6b34e4" aria-label="Violet" checked></label><label><input type="radio" name="wc" id="wc2" value="#e0409f" style="--c:#e0409f" aria-label="Pink"></label><label><input type="radio" name="wc" id="wc3" value="#1b86d8" style="--c:#1b86d8" aria-label="Blue"></label><label><input type="radio" name="wc" id="wc4" value="#12937a" style="--c:#12937a" aria-label="Teal"></label><label><input type="radio" name="wc" id="wc5" value="#e0592a" style="--c:#e0592a" aria-label="Orange"></label>
+        </div></fieldset>
+      </div>
+    </div>
+  </div>
+  <div class="pick">
+    <h2>Roles people pick for themselves</h2>
+    <p>Ready-made sets create the roles and post the menu in one go. These are the real ones. Try picking a few.</p>
+    <div class="tabs" id="tabs"></div>
+    <div class="chips" id="chips"></div>
+    <p class="have" id="have" aria-live="polite">Your roles: none yet</p>
+  </div>
+  <ul class="feats">
+    <li><h3><a href="commands.html#role-menus">Role menus</a></h3>Dropdowns where members tick several roles at once. Edit one and the posted menu updates.</li>
+    <li><h3><a href="commands.html#button-roles">Buttons and reactions</a></h3>Up to 25 role buttons on a panel, or an emoji on any message.</li>
+    <li><h3><a href="commands.html#welcome-autoroles">Autoroles</a></h3>Give new members and new bots their first role, right away or after a delay.</li>
+  </ul>
+</div></section>
+
+<style>
+.rank { position: relative; background: #23272a; border-radius: 16px; padding: clamp(14px, 2.4vw, 24px); display: grid; grid-template-columns: clamp(64px, 20%, 116px) minmax(0, 1fr); gap: 6px clamp(14px, 2.4vw, 26px); align-items: center; }
+.rank img { grid-row: 1 / 4; border-radius: 50%; border: 4px solid #b07bff; width: 100%; }
+.rank .top { text-align: right; font-size: 15px; } .rank .top b { font-size: clamp(24px, 3.4vw, 34px); line-height: 1; margin: 0 8px 0 4px; } .rank .top b:last-child { color: #c69bff; margin-right: 0; }
+.rank .mid { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; flex-wrap: wrap; } .rank .mid b { font-size: clamp(19px, 2.6vw, 26px); } .rank .mid span { font-size: 15px; color: #c8c8c8; font-variant-numeric: tabular-nums; }
+.xp { height: 20px; border-radius: 99px; background: #484b4e; overflow: hidden; } .xp i { display: block; height: 100%; min-width: 20px; border-radius: 99px; background: #b07bff; }
+input[type=range] { width: 100%; height: 44px; accent-color: var(--pink); margin: 0; }
+.unlock { min-height: 54px; }
+</style>
+<section class="world moon" id="together"><div class="wrap">
+  <div class="pair">
+    <div>
+      <h2>Reasons to come back tomorrow</h2>
+      <p>Members earn 15 to 25 XP for a message, at most once a minute, so spamming doesn't help. Levels can hand out roles and unlock GIFs and pictures.</p>
+      <p>Move the slider to see how far someone gets.</p>
+    </div>
+    <div class="panel">
+      <div class="rank"><img src="avatar.png" alt=""><div class="top">RANK<b>#3</b>LEVEL<b id="lv">9</b></div><div class="mid"><b>Mika</b><span id="xpt"></span></div><div class="xp"><i id="xpb" style="width:40%"></i></div></div>
+      <label for="msgs" style="display:block;margin-top:18px"><b id="mc">300</b> messages that earned XP</label>
+      <input type="range" id="msgs" min="0" max="3000" step="10" value="300">
+      <p class="hint unlock" id="unl"></p>
+    </div>
+  </div>
+  <ul class="feats">
+    <li><h3><a href="commands.html#tickets">Tickets</a></h3>A button opens a private channel with your staff. Closing it saves a transcript and sends the member a copy.</li>
+    <li><h3><a href="commands.html#giveaways">Giveaways</a></h3>Members press Enter, the timer runs out, winners are drawn. You can ask for a role and reroll later.</li>
+    <li><h3><a href="commands.html#community">Suggestions and polls</a></h3>Ideas get votes and an answer from staff. Polls are Discord's own, so everyone knows how they work.</li>
+    <li><h3><a href="commands.html#community">Starboard</a></h3>Messages with enough stars land in a hall of fame. Your own star doesn't count.</li>
+    <li><h3><a href="commands.html#reminders-afk">Birthdays</a></h3>A wish at nine in the morning in your time zone, and a role for the day.</li>
+    <li><h3><a href="commands.html#reminders-afk">Reminders and AFK</a></h3>“Remind me in 2 hours.” While you're AFK, pings reach you silently and wait for your return.</li>
+    <li><h3><a href="commands.html#join-to-create">Your own voice room</a></h3>Join one channel and get your own, with a name, a limit and a lock. It vanishes when it's empty.</li>
+    <li><h3><a href="commands.html#youtube-alerts">YouTube alerts</a></h3>New uploads from the channels you choose, announced within minutes.</li>
+  </ul>
+</div></section>
+
+<style>
+.chat { display: flex; flex-direction: column; gap: 14px; height: 370px; overflow-y: auto; overscroll-behavior: contain; padding-bottom: 8px; }
+.chat > div { display: grid; grid-template-columns: 38px minmax(0, 1fr); gap: 0 12px; }
+.chat > :first-child { margin-top: auto; }
+.chat .av { width: 38px; height: 38px; border-radius: 50%; grid-row: 1 / 3; }
+.chat span.av { background: var(--sky); color: var(--ink); display: grid; place-items: center; font-weight: 700; }
+.chat b.who { line-height: 1.2; } .chat .bot { color: var(--pink); }
+.chat .out { white-space: pre-line; overflow-wrap: anywhere; }
+.chat .em { border-left: 4px solid #ff85c0; background: var(--deep); border-radius: 4px 14px 14px 4px; padding: 9px 14px; margin-top: 4px; }
+.chat small { color: var(--soft); font-size: 14px; }
+.chatbox { display: flex; gap: 8px; margin-top: 12px; } .chatbox .btn { width: auto; flex: none; }
+.quick { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.quick button { min-height: 44px; background: var(--deep); border: 0; border-radius: 99px; padding: 6px 15px; cursor: pointer; font-weight: 700; }
+.quick button:hover { background: var(--edge); }
+</style>
+<section class="world sky" id="play"><div class="wrap">
+  <div class="pair flip">
+    <div>
+      <h2>And it's fun to have around</h2>
+      <p>Fifty anime GIF actions, a magic 8-ball, coins, slots, a shop that sells roles, and marriage proposals with an accept button. Hugs, the 8-ball and dice also work in DMs.</p>
+      <p>Try a command. This little chat runs in your browser and sends nothing anywhere. On Discord, hugs come with a GIF.</p>
+    </div>
+    <div class="panel">
+      <div class="chat" id="chat" tabindex="0" aria-label="Demo chat" role="log"></div>
+      <form class="chatbox" id="cf"><input type="text" id="ci" aria-label="Type a command" placeholder="/8ball will it snow?" autocomplete="off" autocapitalize="off" maxlength="120"><button class="btn" type="submit">Send</button></form>
+      <div class="quick" id="quick"></div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.steps { list-style: none; counter-reset: s; margin: 34px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 28px clamp(24px, 4vw, 52px); }
+.steps li { counter-increment: s; }
+.steps li::before { content: counter(s); display: grid; place-items: center; width: 58px; height: 58px; border-radius: 50%; font: 26px "Mochiy", sans-serif; color: var(--ink); background: var(--pink); box-shadow: 0 0 0 6px var(--night), 0 0 0 11px var(--lilac); margin: 11px 0 24px 11px; }
+.steps li:nth-child(2)::before { background: var(--lilac); box-shadow: 0 0 0 6px var(--night), 0 0 0 11px var(--sky); }
+.steps li:nth-child(3)::before { background: var(--sky); box-shadow: 0 0 0 6px var(--night), 0 0 0 11px var(--pink); }
+.steps p { margin-top: 6px; color: #ded2fb; }
+.keeps { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 330px), 1fr)); gap: 28px clamp(24px, 5vw, 70px); margin-top: clamp(56px, 8vw, 100px); align-items: start; }
+.keeps ul { margin: 0; padding: 0; list-style: none; }
+.keeps li { border-top: 2px solid var(--edge); padding: 12px 0; }
+.keeps a { color: var(--sky); }
+.last { text-align: center; margin-top: clamp(64px, 9vw, 120px); }
+.last img { width: 132px; border-radius: 50%; margin: 0 auto 22px; }
+#start { padding-bottom: 70px; }
+</style>
+<section class="world night" id="start"><div class="wrap">
+  <h2>Ready in three steps</h2>
+  <ol class="steps">
+    <li><h3>Add Dimension</h3><p>You need the Manage Server permission on the server you're adding it to.</p></li>
+    <li><h3>Drag its role up</h3><p>Server Settings, then Roles. It can only manage people and roles that are below it.</p></li>
+    <li><h3>Run <code>/setup quick</code></h3><p>Turns on logs, welcome cards, AutoMod, warning punishments, anti-nuke and anti-raid. Your existing settings stay.</p></li>
+  </ol>
+  <div class="go" style="justify-content:flex-start;margin-top:34px"><a class="btn" href="guide.html#add" data-invite>Add to Discord</a><a class="btn line" href="guide.html">Read the setup guide</a></div>
+
+  <div class="keeps">
+    <div><h2>Your messages stay yours</h2><p style="margin-top:16px;color:#ded2fb">Dimension stores the IDs, settings and records its features need. No ads, no tracking, and data is never sold or shared for advertising.</p></div>
+    <ul>
+      <li>It reads messages to filter them, and doesn't save them. If a server turns on logs, edited, deleted or flagged messages are posted in that server's own staff channel.</li>
+      <li>Text you write for a feature, like a reminder or a suggestion, is kept so the feature works.</li>
+      <li>You can ask to see, correct or delete what it holds about you.</li>
+      <li><a href="privacy.html">Read the full privacy policy</a></li>
+    </ul>
+  </div>
+
+  <div class="last"><img src="avatar.png" alt="Dimension's smiling portal face" width="132" height="132"><h2>Open a portal in your server</h2>
+    <div class="go"><a class="btn" href="guide.html#add" data-invite>Add to Discord</a></div></div>
+</div></section>
 </main>
-<footer>Dimension is not affiliated with or endorsed by Discord Inc.</footer>
+
+<footer><div class="wrap"><a href="commands.html">Commands</a><a href="guide.html">Setup guide</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of service</a><a href="https://github.com/cutiefemboiii/dimension-bot/issues">Report a problem</a><p>Dimension is not affiliated with or endorsed by Discord Inc.</p></div></footer>
+<script src="site.js"></script>
+<script src="home.js"></script>
 </body>
 </html>

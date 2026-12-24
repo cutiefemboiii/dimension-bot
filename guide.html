@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Dimension setup guide</title>
+<meta name="claude:search" content="Setup guide for the Dimension Discord bot: adding it, role order, the one-command setup, what to turn on next, staff permissions, use in DMs and fixes for common problems. A getting-started and help page.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="How to add the Dimension Discord bot, put its role in the right place and run the one-command setup.">
+<meta name="theme-color" content="#150a36">
+<link rel="icon" href="avatar.png">
+<link rel="stylesheet" href="style.css">
+<style>
+.jump { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 26px; } .text .jump a { background: var(--deep); color: var(--moon); border-radius: 99px; padding: 9px 16px; text-decoration: none; min-height: 44px; font-size: 16px; } .text .jump a:hover { background: var(--edge); }
+.text ul.roles { list-style: none; padding: 14px; background: var(--deep); border-radius: 24px; margin: 22px 0 0; max-width: 430px; }
+.roles li { margin: 0; padding: 9px 14px; display: flex; align-items: center; gap: 12px; border-radius: 14px; } .roles li::before { content: ""; width: 15px; height: 15px; border-radius: 50%; background: var(--c); }
+.roles .me { background: var(--violet); font-weight: 700; }
+.text a.btn { color: var(--ink); } [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><div class="wrap">
+  <a class="brand" href="index.html"><img src="avatar.png" alt="" width="36" height="36">Dimension</a>
+  <a href="commands.html">Commands</a>
+  <a href="guide.html" aria-current="page">Guide</a>
+  <a href="privacy.html" class="wide">Privacy</a>
+  <a class="btn" href="guide.html#add" data-invite>Add to Discord</a>
+</div></header>
+<main id="main" class="page"><div class="wrap">
+<div class="text">
+<h1>Setup guide</h1>
+<p class="lead">From an empty server to a protected one in about five minutes. You only need the first three steps. The rest is there when you want it.</p>
+<nav class="jump" aria-label="On this page"><a href="#add">Add it</a><a href="#role">Role order</a><a href="#quick">Quick setup</a><a href="#next">What to add next</a><a href="#staff">Your staff</a><a href="#dms">In DMs</a><a href="#help">If something's wrong</a></nav>
+
+<h2 id="add">1. Add Dimension</h2>
+<div data-with-id hidden><p>Pick your server on Discord's page and leave the permissions ticked. Each one belongs to a feature, and you can take any away later.</p><p style="margin-top:18px"><a class="btn" href="#add" data-invite>Add to Discord</a></p></div>
+<div data-without-id><p>In a server that already has Dimension, run <code>/invite</code> and press <b>Add to a server</b>. You can also open Dimension's profile there and press <b>Add App</b>.</p><p>Pick your server and leave the permissions ticked. Each one belongs to a feature, and you can take any away later.</p></div>
+<p>You need the <b>Manage Server</b> permission on that server. When Dimension joins, it says hello with a short version of this guide.</p>
+
+<h2 id="role">2. Drag its role to the top</h2>
+<p>Open <b>Server Settings</b>, then <b>Roles</b>, and drag Dimension above every role it should hand out or moderate. Discord doesn't let a bot touch anyone ranked above it, so anti-nuke can only stop an admin whose role is lower.</p>
+<ul class="roles" aria-label="Example role order"><li style="--c:#ffa6dc" class="me">Dimension</li><li style="--c:#ff7d92">Admin</li><li style="--c:#8ed2ff">Moderator</li><li style="--c:#c9b2ff">Level 10</li><li style="--c:#a99ccf">Member</li></ul>
+
+<h2 id="quick">3. Run <code>/setup quick</code></h2>
+<p>One command, and these are on:</p>
+<ul>
+<li>private <b>#mod-log</b> and <b>#server-logs</b> channels</li>
+<li>welcome messages with an image card</li>
+<li>AutoMod for invite links, spam and messages with five or more mentions</li>
+<li>warning punishments: three warnings give a one-hour timeout, five a kick, seven a ban</li>
+<li>anti-nuke and anti-raid, if the server owner or someone they trust runs the command</li>
+</ul>
+<p>You can choose the welcome channel, a role for every new member and your staff role in the same command. Run it again whenever you like: it keeps what you've already set. <code>/settings</code> shows everything at a glance.</p>
+
+<h2 id="next">What to add next</h2>
+<h3>Let people pick roles</h3>
+<p><code>/rolemenu preset</code> creates a ready-made set, such as pronouns, countries, name colours or notification pings, and posts its menu. <code>/rolemenu create</code> builds one from your own roles.</p>
+<h3>Make new members accept the rules</h3>
+<p><code>/verify setup channel:#rules</code> hides the server until someone reacts to your rules. Everyone who is already there keeps access. <code>/verify check</code> lists anything that would still let people around it.</p>
+<h3>Open a support desk</h3>
+<p><code>/ticket panel</code> posts a button. Each press opens a private channel for that member and your staff role.</p>
+<h3>Turn on level rewards</h3>
+<p>Members collect XP from the start. <code>/levels reward</code> ties a role to a level, and <code>/levels announce</code> sets where level-ups are posted.</p>
+<h3>Decide who security trusts</h3>
+<p><code>/security trust</code> adds people who are never limited and can change security settings. Keep that list short. In an emergency, <code>/security panic</code> locks every channel and <code>/security calm</code> undoes it.</p>
+<p style="margin-top:22px"><a href="commands.html">Browse the 232 commands</a></p>
+
+<h2 id="staff">Who on your team can use what</h2>
+<p>Dimension follows Discord's permissions. Someone with Ban Members can use <code>/ban</code>, and someone with Manage Server can change settings. To give a role one command and nothing else, open <b>Server Settings</b>, then <b>Integrations</b>, then <b>Dimension</b>.</p>
+<p>When the person who runs Dimension joins your server, they get a role without any permissions, so you know who they are. With <code>/setup team</code> you decide whether they may read the bot's mod log. The <a href="terms.html#team">Terms</a> explain it.</p>
+<p>Moderators who prefer typing can use a dot: <code>.ban @user reason</code> or <code>.purge 20</code>. <code>/prefix</code> changes the dot to something else.</p>
+
+<h2 id="dms">Use it in DMs and group chats</h2>
+<p>Hugs, the 8-ball, rock paper scissors, reminders and a few others also work outside servers. Run <code>/invite</code> and press <b>Add to my account</b>. In a DM with Dimension itself they work right away, as long as you share a server.</p>
+<p data-with-id hidden><a href="#dms" data-user>Add Dimension to your account</a></p>
+
+<h2 id="help">If something's wrong</h2>
+<h3>“My role is too low”</h3>
+<p>Drag Dimension's role above the role or the person it should manage. That's step 2.</p>
+<h3>Commands don't show up</h3>
+<p>Restart Discord first. If they're still missing, check <b>Server Settings</b>, then <b>Integrations</b>, in case they're switched off for your role or channel. Adding the bot again also helps and doesn't delete anything.</p>
+<h3>No welcome or rank card</h3>
+<p>Dimension needs <b>Attach Files</b> in that channel. Without it, only the text is sent.</p>
+<h3>AutoMod ignores my test message</h3>
+<p>People with Manage Messages are never filtered. Test with an account that doesn't have it.</p>
+<h3>Dimension warned my server or left it</h3>
+<p>The bot checks servers against the <a href="terms.html#checks">Terms</a>. A warning says what to change and by when, and once it's fixed you're done. If you think it's a mistake, write to <a href="mailto:cutiefemboiii@gmail.com">cutiefemboiii@gmail.com</a> with your server ID.</p>
+<h3>Something else</h3>
+<p><a href="https://github.com/cutiefemboiii/dimension-bot/issues">Open an issue on GitHub</a> and describe what you did and what happened. Issues are public. For anything private, write to <a href="mailto:cutiefemboiii@gmail.com">cutiefemboiii@gmail.com</a>.</p>
+</div>
+</div></main>
+<footer><div class="wrap"><a href="commands.html">Commands</a><a href="guide.html">Setup guide</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of service</a><a href="https://github.com/cutiefemboiii/dimension-bot/issues">Report a problem</a><p>Dimension is not affiliated with or endorsed by Discord Inc.</p></div></footer>
+<script src="site.js"></script>
+</body>
+</html>
